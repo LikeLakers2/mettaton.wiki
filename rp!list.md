@@ -10,6 +10,7 @@ rp!list `[page number]`
 Lists characters for that server, sorted by character ID.
 
 You may specify the following things in place of a number, for special lists:
+
 | Parameter text | What you'll get |
 |:--------------:| --------------- |
 | `me`/`@me` | List your own characters. |
