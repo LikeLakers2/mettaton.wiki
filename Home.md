@@ -33,7 +33,13 @@ Commands that are in bold require admin access. Click on a command to view more 
 | Command | Description | Aliases |
 |:-------:| ----------- | ------- |
 | [`rp!register`<br/>`rp!reregister`](rp!register) | Register a character for roleplay. This is done in PM, and you are able to exit at any time. | |
-| `rp!charmanage`<br/>(DEPRECATED, DO NOT USE) | Manages characters, as well as listing them. For more info, and a list of sub-commands, check out the help for this command. | `rp!cm` |
+| `rp!charmanage`<br/>(DEPRECATED) | Manages characters, as well as listing them. | `rp!cm` |
+| [`rp!view`](rp!view) | View a character. | |
+| [`rp!set`](rp!set) | Manage the fields on one of your characters. | |
+| **[`rp!setprop`](rp!setprop)** | Set a property on a character -- these are admin-only fields. | |
+| [`rp!list`](rp!list) | Get a list of characters. | |
+| [`rp!search`](rp!search) | Search for a character! | |
+| [`rp!delete`](rp!delete) | Delete a character you've made. | |
 
 ### Role Management
 | Command | Description | Aliases |
