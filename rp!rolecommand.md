@@ -1,5 +1,5 @@
 ## Usage
-rp!<rolecommand> `<@users>`
+rp!`<rolecommand>` `<@users>`
 
 ## Parameters
 | Parameter name | Description | Optional? | Default |
