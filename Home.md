@@ -21,7 +21,7 @@ If there is any discrepency and the bot is not helping, please feel free to ping
 This help text will eventually be transferred over to external service (Dropbox or Github Wiki pages), but for now please understand.
 ```
 # Commands
-Commands that are in bold require admin access.
+Commands that are in bold require admin access. Click on a command to view more about it.
 
 | Category | Command | Description | Aliases |
 | -------- |:-------:| ----------- | ------- |
@@ -34,6 +34,3 @@ Commands that are in bold require admin access.
 | **Misc** | `rp!diceroll` | Roll some dice. Useful if you need a quick random number. *Aliases: rp!roll, rp!dr* | `rp!role` `rp!ignore` |
 | **Admin** | **`rp!ignore`** | Manages my ignore list -- people on this list will not be able to use commands. | |
 | **Secret** | `rp!?????` | ... | |
-
-
-Click on a command to view more about it.
