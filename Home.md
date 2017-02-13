@@ -25,8 +25,8 @@ Commands that are in bold require admin access. Click on a command to view more 
 
 | Category | Command | Description | Aliases |
 | -------- |:-------:| ----------- | ------- |
-| **Archival** | `rp!archive` | Archival feature similar to 42 and Beta 42's `+archive` command. | |
-|  | **`rp!archivechan`** | Manages my channels that will automatically be logged to file. | |
+| **Archival** | [`rp!archive`](rp!archive) | Archival feature similar to 42 and Beta 42's `+archive` command. | |
+|  | **[`rp!archivechan`](rp!archivechan)** | Manages my channels that will automatically be logged to file. | |
 | **Character Manager** | `rp!register` | Register a character for roleplay. This is done in PM, and you are able to exit at any time. | |
 |  | `rp!charmanage` | Manages characters, as well as listing them. For more info, and a list of sub-commands, check out the help for this command. | `rp!cm` |
 | **Role Management** | `rp!giveme` | Gives you access to the roleplay channels. | |
