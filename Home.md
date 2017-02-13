@@ -27,10 +27,10 @@ Commands that are in bold require admin access. Click on a command to view more 
 | -------- |:-------:| ----------- | ------- |
 | **Archival** | [`rp!archive`](rp!archive) | Archival feature similar to 42 and Beta 42's `+archive` command. | |
 |  | **[`rp!archivechan`](rp!archivechan)** | Manages my channels that will automatically be logged to file. | |
-| **Character Manager** | `rp!register` | Register a character for roleplay. This is done in PM, and you are able to exit at any time. | |
-|  | `rp!charmanage` | Manages characters, as well as listing them. For more info, and a list of sub-commands, check out the help for this command. | `rp!cm` |
-| **Role Management** | `rp!giveme` | Gives you access to the roleplay channels. | |
-|  | **`rp!<rolecommand>`** | Gives the <role> role to someone. Multiple people can be specified. | |
-| **Misc** | `rp!diceroll` | Roll some dice. Useful if you need a quick random number. *Aliases: rp!roll, rp!dr* | `rp!role` `rp!ignore` |
-| **Admin** | **`rp!ignore`** | Manages my ignore list -- people on this list will not be able to use commands. | |
+| **Character Manager** | [`rp!register`/`rp!reregister`](rp!register) | Register a character for roleplay. This is done in PM, and you are able to exit at any time. | |
+|  | [`rp!charmanage`]() | Manages characters, as well as listing them. For more info, and a list of sub-commands, check out the help for this command. | `rp!cm` |
+| **Role Management** | [`rp!giveme`](rp!giveme) | Gives you access to the roleplay channels. | |
+|  | **[`rp!<rolecommand>`](rp!rolecommand)** | Gives the <role> role to someone. Multiple people can be specified. | |
+| **Misc** | [`rp!diceroll`](rp!diceroll) | Roll some dice. Useful if you need a quick random number. *Aliases: rp!roll, rp!dr* | `rp!role` `rp!ignore` |
+| **Admin** | **[`rp!ignore`](rp!ignore)** | Manages my ignore list -- people on this list will not be able to use commands. | |
 | **Secret** | `rp!?????` | ... | |
