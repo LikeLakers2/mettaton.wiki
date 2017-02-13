@@ -13,13 +13,9 @@ To force a parameter to have spaces, put `"quotes"` around your parameter. For e
 
 My normal invoker is `rp!`, however you may also use these in place of that: `mtt!`, `mettaton!`, `:mttyeah:`, `:mttoh:`
 
-```
-PLEASE NOTE THAT THIS HELP MAY BE OUTDATED IN SOME PARTS AND COMMANDS MAY NOT FUNCTION EXACTLY AS DESCRIBED.
+> PLEASE NOTE THAT THIS HELP MAY BE OUTDATED IN SOME PARTS AND COMMANDS MAY NOT FUNCTION EXACTLY AS DESCRIBED.
+> If there is any discrepency and the bot is not helping, please feel free to ping **@MichiRecRoom#9507** on discord.
 
-If there is any discrepency and the bot is not helping, please feel free to ping **MichiRecRoom#9507**.
-
-This help text will eventually be transferred over to external service (Dropbox or Github Wiki pages), but for now please understand.
-```
 # Commands
 Commands that are in bold require admin access. Click on a command to view more about it.
 
