@@ -1,3 +1,5 @@
+**This command is admin-only.**
+
 ## Usage
 rp!setprop `<character name/ID>` `<field>` `<text>/delete`
 
