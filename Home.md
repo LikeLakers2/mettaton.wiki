@@ -11,7 +11,7 @@ Do not include `< >` or `[ ]` around your parameters when executing commands.
 
 To force a parameter to have spaces, put `"quotes"` around your parameter. For example, `rp!set <ID> Name "Mr. Bags"` will force "Mr. Bags" to be one parameter rather than two.
 
-My normal invoker is `rp!`, however you may also use these in place of that: `mtt!`, `mettaton!`, `:mttyeah:`, `:mttoh:`
+My normal invoker is `rp!` or a mention at the start of a message, however you may also use these in place of that: `mtt!`, `mettaton!`, `:mttkinky:`, `:mttintrigue:`
 
 > PLEASE NOTE THAT THIS HELP MAY BE OUTDATED IN SOME PARTS AND COMMANDS MAY NOT FUNCTION EXACTLY AS DESCRIBED.
 > If there is any discrepency and the bot is not helping, please feel free to ping **@MichiRecRoom#9507** on discord.
