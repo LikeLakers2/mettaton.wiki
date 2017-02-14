@@ -1,3 +1,5 @@
+**This command is admin-only.**
+
 ## Usage
 rp!`<rolecommand>` `<@users>`
 
