@@ -9,7 +9,7 @@ rp!list `[page number]`
 ## Description
 Lists characters for that server, sorted by character ID.
 
-You may specify the following things in place of a number, for special lists:
+You may specify the following things in place of a page number, for special lists:
 
 | Parameter text | What you'll get |
 |:--------------:| --------------- |
