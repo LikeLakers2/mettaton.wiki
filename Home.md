@@ -17,13 +17,13 @@ My normal invoker is `rp!` or a mention at the start of a message, however you m
 > If there is any discrepency and the bot is not helping, please feel free to ping **@MichiRecRoom#9507** on discord.
 
 # Commands
-Commands that are in bold require admin access. Click on a command to view more about it.
+Click on a command to view more about it. Commands with a `*` after them mean that those commands are locked to admins only.
 
 ### Archival
 | Command | Description | Aliases |
 |:-------:| ----------- | ------- |
 | [`rp!archive`](rp!archive) | Archival feature similar to 42 and Beta 42's `+archive` command. | |
-| **[`rp!archivechan`](rp!archivechan)** | Manages my channels that will automatically be logged to file. | |
+| [`rp!archivechan`](rp!archivechan)* | Manages my channels that will automatically be logged to file. | |
 
 ### Character Manager
 | Command | Description | Aliases |
@@ -32,7 +32,7 @@ Commands that are in bold require admin access. Click on a command to view more 
 | `rp!charmanage`<br/>(DEPRECATED) | Manages characters, as well as listing them. | `rp!cm` |
 | [`rp!view`](rp!view) | View a character. | |
 | [`rp!set`](rp!set) | Manage the fields on one of your characters. | |
-| **[`rp!setprop`](rp!setprop)** | Set a property on a character -- these are admin-only fields. | |
+| [`rp!setprop`](rp!setprop)* | Set a property on a character -- these are admin-only fields. | |
 | [`rp!list`](rp!list) | Get a list of characters. | |
 | [`rp!search`](rp!search) | Search for a character! | |
 | [`rp!delete`](rp!delete) | Delete a character you've made. | |
@@ -41,7 +41,7 @@ Commands that are in bold require admin access. Click on a command to view more 
 | Command | Description | Aliases |
 |:-------:| ----------- | ------- |
 | [`rp!giveme`](rp!giveme) | Gives you access to the roleplay channels. | |
-| **[`rp!<rolecommand>`](rp!rolecommand)** | Gives the <role> role to someone. Multiple people can be specified. | |
+| [`rp!<rolecommand>`](rp!rolecommand)* | Gives the <role> role to someone. Multiple people can be specified. | |
 
 ### Misc
 | Command | Description | Aliases |
@@ -51,7 +51,7 @@ Commands that are in bold require admin access. Click on a command to view more 
 ### Admin
 | Command | Description | Aliases |
 |:-------:| ----------- | ------- |
-| **[`rp!ignore`](rp!ignore)** | Manages my ignore list -- people on this list will not be able to use commands. | |
+| [`rp!ignore`](rp!ignore)* | Manages my ignore list -- people on this list will not be able to use commands. | |
 
 ### Secret
 | Command | Description | Aliases |
