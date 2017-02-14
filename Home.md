@@ -13,7 +13,7 @@ To force a parameter to have spaces, put `"quotes"` around your parameter. For e
 
 My normal invoker is `rp!` or a mention at the start of a message, however you may also use these in place of that: `mtt!`, `mettaton!`, `:mttkinky:`, `:mttintrigue:`
 
-> PLEASE NOTE THAT THIS HELP MAY BE OUTDATED IN SOME PARTS AND COMMANDS MAY NOT FUNCTION EXACTLY AS DESCRIBED.
+> Please note that the transition to GitHub Wiki pages is still in progress -- there may be some discrepencies and weird formatting of how the commands work.
 > If there is any discrepency and the bot is not helping, please feel free to ping **@MichiRecRoom#9507** on discord.
 
 # Commands
