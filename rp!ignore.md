@@ -1,3 +1,5 @@
+**This command is admin-only.**
+
 ## Usage
 rp!ignore `<add/remove/list>` `[@users]`
 
