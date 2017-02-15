@@ -16,7 +16,7 @@ rp!reregister `<Character ID to resubmit>`
 ## Parameters
 | Parameter name | Description | Optional? | Default |
 |:--------------:| ----------- |:---------:|:-------:|
-| <Character ID to resubmit | The character ID to load data from. | No | |
+| `<Character ID to resubmit>` | The character ID to load data from. | No | |
 
 ## Description
 This command allows you to edit and resubmit a character that you've submitted before. It's mostly useful when your character has been denied and you wish to resubmit it instead of editing it's character data, as this sets the `Status` back to `Pending`.
